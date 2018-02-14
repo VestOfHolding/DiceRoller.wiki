@@ -25,6 +25,8 @@ This script uses [dice notation](https://en.wikipedia.org/wiki/Dice_notation) to
 
 ### Restrictions
 
+* This script currently cannot handle any arithmetic operators besides "+".
+  * `!roll 1d20 - 5` will throw an error.
 * No more than ten dice/modifiers can be used in one command. This is to minimize the impact that displaying all of the individual dice rolls has on chat.
   * `!roll 11d6`, `!roll 8d6 + 4d8`, and `!roll 10d6 + 5` are all examples of rolls that will hit this limit.
 * The number of sides a dice has cannot exceed 1000.
