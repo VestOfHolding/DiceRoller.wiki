@@ -37,7 +37,8 @@ This script uses [dice notation](https://en.wikipedia.org/wiki/Dice_notation) to
 
 | Value  | Default |
 | ------------- | ------------- |
-| Command  | !roll  |
-| Cooldown  | 2  |
+| Command  | !roll |
+| Permission | Everyone |
+| Cooldown (seconds)  | 2 |
 
 
