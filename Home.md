@@ -13,6 +13,8 @@ This script uses [dice notation](https://en.wikipedia.org/wiki/Dice_notation) to
 * `!roll`
   * With no other parameters specified, this script will roll 1d20.
   * Example output: `Rolling 1d20... 14`
+* `!roll d6`
+  * If the number of dice is not specified, the roll will default to 1.
 * `!roll 1d20`
   * The normal standard notation is accepted.
   * Example output: `Rolling 1d20... 2`
@@ -37,10 +39,11 @@ This script uses [dice notation](https://en.wikipedia.org/wiki/Dice_notation) to
 
 ## Configurable Values
 
-| Value  | Default |
+| Value | Default |
 | ------------- | ------------- |
-| Command  | !roll |
+| Command | !roll |
 | Permission | Everyone |
-| Cooldown (seconds)  | 2 |
+| Cooldown (seconds) | 2 |
+| User cooldown (seconds) | 3 |
 
 
